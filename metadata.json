@@ -1,0 +1,6 @@
+{
+  "name": "3D Flipbook Reader",
+  "description": "Realistic 3D PDF & digital document flipbook reader with realistic page turning, full-screen viewing, offline PDF support, bookmarks, and annotations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
